@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chanoknan Sirikupt | Video Editor</title>
+<meta name="description" content="Chanoknan Sirikupt is a video editor for long-form YouTube and short-form TikTok. Watch 23 episodes and 66 clips.">
+<meta name="theme-color" content="#FFFBF3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chanoknan Sirikupt, video editor">
+<meta property="og:description" content="Long-form YouTube episodes and short-form TikTok clips.">
+<meta property="og:image" content="https://khundays.github.io/Khunday/assets/art/share.jpg">
+<link rel="icon" href="assets/art/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400..700&family=Gloock&family=Playfair+Display:ital,wght@1,400..600&family=Sriracha&family=Trirong:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="home">
+<a class="skip" href="#long" data-t="skip"></a>
+
+<header class="top">
+  <a class="mark" href="#home">Chanoknan Sirikupt</a>
+  <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav" data-t="menu"></button>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#long">Long-form</a>
+    <a href="#short">Short-form</a>
+    <a href="#behind" data-t="nav_behind"></a>
+    <a href="#about" data-t="nav_about"></a>
+    <a href="#contact" data-t="nav_contact"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="th" lang="th">ไทย</button>
+    <button type="button" data-lang="en" lang="en">English</button>
+  </div>
+</header>
+
+<main>
+<!-- Cover: a magazine front page, cut and pasted -->
+<section class="cover">
+  <div class="cover-in">
+    <div class="sheet s-sage" aria-hidden="true"><i></i></div>
+    <div class="sheet s-check" aria-hidden="true"><i></i></div>
+    <h1 class="masthead"><span>Chanoknan</span> <em>Sirikupt</em></h1>
+    <div class="figure">
+      <img class="fig-body" src="assets/art/cutout-body.webp" width="752" height="1360" fetchpriority="high" alt="" data-t-alt="portrait">
+      <img class="fig-bloom" src="assets/art/cutout-bloom.webp" width="752" height="412" alt="">
+    </div>
+    <div class="note"><div class="note-in">
+      <p class="thai-name" lang="th">ชนกนันท์ ศิริคุปต์</p>
+      <p data-t="lead"></p>
+      <p class="hero-stat"><b>45.4M+</b> <span data-t="stat"></span></p>
+      <a class="btn" href="#long" data-t="cta_wide"></a>
+      <a class="btn b-sage" href="#short" data-t="cta_tall"></a>
+    </div></div>
+    <a class="print p-wide" href="#long"><span class="tape t-check" aria-hidden="true"></span><img src="https://i.ytimg.com/vi/fOAWvQrh4_c/maxresdefault.jpg" width="1280" height="720" alt=""><b>Where the Dead Sink</b></a>
+    <button type="button" class="print p-tall" id="coverClip"><span class="tape" aria-hidden="true"></span><img src="assets/clips/tt29.webp" width="420" height="560" alt=""><span class="views" data-t="cover_views"></span></button>
+  </div>
+</section>
+
+<!-- Long-form: a magazine spread with index tabs -->
+<section class="long torn t-sage" id="long">
+  <div class="wrap">
+    <div class="long-head">
+      <h2>Long-form</h2>
+      <p class="intro" data-t="long_p"></p>
+    </div>
+    <div class="magazine">
+      <div class="shows" id="shows" role="group" data-t-label="shows_label"></div>
+      <div class="spread">
+        <div class="stage" id="stage">
+          <div class="sheet s-under" aria-hidden="true"><i></i></div>
+          <div class="screen" id="screen"></div>
+          <span class="tape a" aria-hidden="true"></span><span class="tape t-check b" aria-hidden="true"></span>
+        </div>
+        <div class="page" aria-live="polite">
+          <p class="tag" id="nowTag"></p>
+          <h3 id="nowTitle"></h3>
+          <p class="now-sub" id="nowSub" lang="th"></p>
+          <p class="show-note" id="showNote"></p>
+          <a id="nowLink" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+      </div>
+      <ol class="prints" id="eps"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- Short-form: photographs, film and stamps on a gingham cloth -->
+<section class="short" id="short">
+  <div class="lace" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="short-head">
+      <h2>Short-form</h2>
+      <p class="intro" data-t="short_p"></p>
+    </div>
+    <div class="collage" id="collage">
+      <div class="doily"><p class="num">45.4M+</p><p data-t="stat"></p></div>
+    </div>
+    <p class="more"><button type="button" class="btn" id="moreWall" aria-controls="reels"></button></p>
+    <div class="reels" id="reels" hidden></div>
+    <div class="sheets" id="sets"></div>
+  </div>
+</section>
+
+<!-- Behind the cut: project timelines -->
+<section class="behind torn t-pink" id="behind">
+  <div class="wrap">
+    <div class="behind-head">
+      <h2 data-t="bts_h"></h2>
+      <p class="intro" data-t="bts_p"></p>
+    </div>
+    <div class="desks">
+      <figure class="desk">
+        <span class="tape t-check" aria-hidden="true"></span>
+        <button type="button" data-zoom="assets/behind/premiere.webp"><img src="assets/behind/premiere.webp" width="1859" height="980" loading="lazy" alt="" data-t-alt="bts1_alt"></button>
+        <figcaption><p class="tag">Premiere Pro</p><h3 data-t="bts1_t"></h3><p data-t="bts1_b"></p></figcaption>
+      </figure>
+      <figure class="desk">
+        <span class="tape" aria-hidden="true"></span>
+        <button type="button" data-zoom="assets/behind/capcut.webp"><img src="assets/behind/capcut.webp" width="1780" height="1030" loading="lazy" alt="" data-t-alt="bts2_alt"></button>
+        <figcaption><p class="tag">CapCut</p><h3 data-t="bts2_t"></h3><p data-t="bts2_b"></p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- About: a journal page -->
+<section class="about torn t-cream" id="about">
+  <div class="wrap">
+    <div class="journal">
+      <div class="album">
+        <figure class="polaroid"><img src="assets/art/camera.webp" width="900" height="1039" loading="lazy" alt="" data-t-alt="camera_alt"></figure>
+        <figure class="polaroid small"><span class="tape" aria-hidden="true"></span><img src="assets/art/garden.webp" width="640" height="820" loading="lazy" alt="" data-t-alt="garden_alt"></figure>
+      </div>
+      <div class="story">
+        <h2 data-t="about_h"></h2>
+        <p class="statement" data-t="about_p"></p>
+        <ul class="plain"><li data-t="s1"></li><li data-t="s2"></li><li data-t="s4"></li></ul>
+      </div>
+    </div>
+    <div class="cards">
+      <section class="card c-jobs">
+        <h3 data-t="exp_h"></h3>
+        <article><p class="when" data-t="job1_d"></p><div><h4 data-t="job1_t"></h4><ul><li data-t="job1_b1"></li><li data-t="job1_b2"></li><li data-t="job1_b3"></li></ul></div></article>
+        <article><p class="when" data-t="job2_d"></p><div><h4 data-t="job2_t"></h4><ul><li data-t="job2_b1"></li><li data-t="job2_b2"></li></ul></div></article>
+      </section>
+      <section class="card c-svc">
+        <h3 data-t="svc_h"></h3>
+        <dl><dt data-t="svc1"></dt><dd data-t="svc1_d"></dd><dt data-t="svc2"></dt><dd data-t="svc2_d"></dd><dt data-t="svc3"></dt><dd data-t="svc3_d"></dd></dl>
+      </section>
+      <section class="card c-edu">
+        <span class="tape t-check" aria-hidden="true"></span>
+        <h3 data-t="edu_h"></h3>
+        <h4 data-t="edu1_t"></h4><p data-t="edu1_co"></p><p data-t="edu1_b"></p>
+        <h4 data-t="edu2_t"></h4><p data-t="edu2_co"></p>
+        <h4 data-t="lang_h"></h4><p data-t="lang_v"></p>
+      </section>
+      <section class="kit">
+        <h3 data-t="tools_h"></h3>
+        <ul><li class="tag">Premiere Pro</li><li class="tag">After Effects</li><li class="tag">CapCut</li><li class="tag">Photoshop</li></ul>
+      </section>
+    </div>
+  </div>
+</section>
+
+<!-- Contact: a postcard -->
+<section class="contact torn t-olive" id="contact">
+  <div class="wrap">
+    <div class="mailbox">
+      <img class="bloom" src="assets/art/sunflower.webp" width="748" height="568" loading="lazy" alt="">
+      <div class="postcard">
+        <div class="message">
+          <h2 data-t="contact_h"></h2>
+          <p class="intro" data-t="contact_p"></p>
+          <a class="mail" href="mailto:chanoknansirikupt@gmail.com">chanoknansirikupt<wbr>@gmail.com</a>
+          <button type="button" class="btn" data-copy="chanoknansirikupt@gmail.com" data-t="copy_email"></button>
+          <p class="copied" id="copied" role="status"></p>
+        </div>
+        <div class="address">
+          <div class="postage" aria-hidden="true">
+            <svg class="postmark" viewBox="0 0 220 110"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="55" cy="55" r="46"/><circle cx="55" cy="55" r="31"/><path d="M104 32q15-9 30 0t30 0 30 0 24 0M106 47q15-9 30 0t30 0 30 0 22 0M106 62q15-9 30 0t30 0 30 0 22 0M104 77q15-9 30 0t30 0 30 0 24 0"/></g><text x="55" y="61" text-anchor="middle">2026</text></svg>
+            <div class="stamp-wrap"><div class="stamp perf"><img src="assets/art/petals.webp" alt=""></div></div>
+          </div>
+          <dl>
+            <dt data-t="phone_h"></dt><dd><a href="tel:+66960799268">096-079-9268</a></dd>
+            <dt>LINE</dt><dd><button type="button" class="linkish" data-copy="Days.17">Days.17</button></dd>
+            <dt data-t="open_h"></dt><dd data-t="open_v"></dd>
+            <dt data-t="avail_h"></dt><dd data-t="avail_v"></dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <footer><span data-t="footer"></span><a href="#home" data-t="back_top"></a></footer>
+  </div>
+</section>
+</main>
+
+<dialog class="player" id="player" data-t-label="player_label">
+  <div class="player-in">
+    <div class="player-frame" id="playerFrame"></div>
+    <div class="player-bar">
+      <p id="playerTitle"></p>
+      <button type="button" id="prev" data-t="prev"></button>
+      <button type="button" id="next" data-t="next"></button>
+      <a id="playerLink" target="_blank" rel="noopener noreferrer" data-t="watch_tt"></a>
+      <button type="button" id="close" data-t="close"></button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="zoom" id="zoom" data-t-label="zoom_label">
+  <button type="button" id="zoomClose" data-t="close"></button>
+  <div class="zoom-scroll"><img id="zoomImg" alt=""></div>
+</dialog>
+
+<noscript><p class="nojs">This portfolio needs JavaScript to list the videos. You can reach Chanoknan at chanoknansirikupt@gmail.com.</p></noscript>
+<script src="js/content.js"></script>
+<script src="js/app.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
